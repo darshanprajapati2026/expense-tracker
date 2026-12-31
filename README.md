@@ -2,7 +2,7 @@
 
 A full-stack expense tracker where users register, log in and manage their own income and expenses.
 
-**Live demo:** https://ext.krushilwebservices.in/
+**Live demo:** expense-tracker-dist.vercel.app
 
 ## Features
 - JWT authentication (register and login)
