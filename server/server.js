@@ -4,7 +4,17 @@ const mongoose = require("mongoose");
 const cors = require("cors");
 
 const app = express();
-app.use(cors());
+// CORS configuration
+const allowedOrigins = [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "https://zingy-sunburst-12059f.netlify.app",
+    "https://ext.krushilwebservices.in"
+];
+
+app.use(cors({
+    origin: allowedOrigins
+}));
 app.use(express.json());
 const Transaction = require("./models/Transaction");
 const auth = require("./middleware/auth");
